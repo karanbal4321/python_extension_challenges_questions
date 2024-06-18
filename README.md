@@ -1,4 +1,4 @@
-# Python Extension Challenges
+# Python Foundations Extension Challenges
 
 This repo contains the extension challenges for Python Foundations.
 
